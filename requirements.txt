@@ -1,0 +1,10 @@
+# Core browser automation
+playwright>=1.44.0
+
+# Stealth patches — reduces bot detection signals in Playwright
+# Install: pip install undetected-playwright
+undetected-playwright>=0.3.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+lxml>=5.0.0

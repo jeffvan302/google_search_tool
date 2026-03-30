@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google_search_tool"
+version = "0.1.0"
+description = "Human-like Google search using Playwright with stealth and randomized delays"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jeff", email = "jeff@nardana.net" }]
+keywords = ["google", "search", "playwright", "scraping", "automation"]
+
+dependencies = [
+    "playwright>=1.44.0",
+    "undetected-playwright>=0.3.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+
+[project.scripts]
+google-search = "google_search_tool.cli:main"
+gsearch       = "google_search_tool.cli:main"
+gfetch        = "google_search_tool.webget_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["google_search_tool*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+google_search_tool/__init__.py
+google_search_tool/_browser.py
+google_search_tool/cli.py
+google_search_tool/delays.py
+google_search_tool/parser.py
+google_search_tool/searcher.py
+google_search_tool/webget.py
+google_search_tool/webget_cli.py
+google_search_tool.egg-info/PKG-INFO
+google_search_tool.egg-info/SOURCES.txt
+google_search_tool.egg-info/dependency_links.txt
+google_search_tool.egg-info/entry_points.txt
+google_search_tool.egg-info/requires.txt
+google_search_tool.egg-info/top_level.txt

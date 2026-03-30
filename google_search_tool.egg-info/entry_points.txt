@@ -1,0 +1,4 @@
+[console_scripts]
+gfetch = google_search_tool.webget_cli:main
+google-search = google_search_tool.cli:main
+gsearch = google_search_tool.cli:main
